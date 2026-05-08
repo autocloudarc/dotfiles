@@ -1,0 +1,25 @@
+[core]
+  editor = vim
+  excludesfile = ~/.gitignore_global
+
+[init]
+  defaultBranch = main
+
+[pull]
+  rebase = false
+
+[fetch]
+  prune = true
+
+[rebase]
+  autosquash = true
+
+[color]
+  ui = auto
+
+[alias]
+  st = status -sb
+  co = checkout
+  br = branch
+  ci = commit
+  lg = log --graph --decorate --oneline --all
